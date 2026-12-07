@@ -1,6 +1,6 @@
 # 🏆 Ranking de Alunos - Desenvolvimento Web 2026.1
 
-**Atualizado em:** 30/11/2026 07:29 UTC
+**Atualizado em:** 07/12/2026 07:24 UTC
 
 ## 📊 Top 20 Alunos
 
